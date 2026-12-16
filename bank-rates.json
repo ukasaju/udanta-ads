@@ -2,7 +2,7 @@
   "_comment": "Candidate sheet built by scripts/fetch-bank-rates.py. Review against the sources before publishing; term ladders are carried over from the previous sheet and must be checked by hand.",
   "bs": {
     "year": 2083,
-    "month": 8
+    "month": 9
   },
   "banks": [
     {
@@ -18,7 +18,7 @@
       },
       "fixed": {
         "6m": 2.75,
-        "best": 4.25
+        "best": 4.0
       },
       "loans": {
         "base": 4.95,
@@ -40,7 +40,7 @@
       },
       "fixed": {
         "6m": 2.8,
-        "best": 3.5
+        "best": 3.6
       },
       "loans": {
         "base": 4.94,
@@ -84,7 +84,7 @@
         "max": 2.8
       },
       "fixed": {
-        "best": 4.5
+        "best": 4.15
       },
       "loans": {
         "base": 4.59,
@@ -284,8 +284,8 @@
       "symbol": "HBL",
       "logo": "https://raw.githubusercontent.com/ukasaju/udanta-ads/main/bank-logos/himalayan.png",
       "savings": {
-        "min": 2.76,
-        "max": 3.26
+        "min": 2.75,
+        "max": 2.9
       },
       "fixed": {
         "1y": 3.0,
@@ -312,7 +312,7 @@
       },
       "fixed": {
         "5y": 3.75,
-        "2y": 3.5,
+        "2y": 3.25,
         "1y": 3.0,
         "6m": 2.9,
         "best": 3.75
@@ -383,7 +383,7 @@
       },
       "fixed": {
         "6m": 2.75,
-        "best": 3.65
+        "best": 3.6
       },
       "loans": {
         "base": 3.97,
@@ -423,13 +423,13 @@
         "max": 3.01
       },
       "fixed": {
-        "2y": 3.31,
-        "best": 3.31
+        "2y": 3.27,
+        "best": 3.27
       },
       "loans": {
-        "base": 4.83,
-        "home": 5.83,
-        "auto": 6.33
+        "base": 4.82,
+        "home": 5.82,
+        "auto": 6.32
       }
     }
   ]
